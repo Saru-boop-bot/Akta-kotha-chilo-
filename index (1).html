@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>একটা প্রশ্ন আছে</title>
+  <style>
+    body { background: #fff3c4; text-align: center; font-family: sans-serif; padding: 80px 20px; }
+    button { font-size: 20px; padding: 12px 30px; margin: 10px; border: none; border-radius: 30px; color: white; }
+    #yes { background: #2e7d32; }
+    #no { background: #c62828; }
+  </style>
+</head>
+<body>
+  <h1 id="text"> তুমি কি আমার বউ হবে 😜</h1>
+  <button id="yes" onclick="sayYes()">হ্যাঁ</button>
+  <button id="no" onpointerdown="runAway()" onclick="runAway()">না</button>
+
+  <script>
+    function runAway() {
+      var b = document.getElementById('no');
+      b.style.position = 'fixed';
+      b.style.left = Math.random() * (window.innerWidth - 100) + 'px';
+      b.style.top = Math.random() * (window.innerHeight - 60) + 'px';
+    }
+    function sayYes() {
+      document.getElementById('text').innerHTML = 'আমি আগেই জানতাম! 🙈💝';
+      document.getElementById('no').style.display = 'none';
+    }
+  </script>
+</body>
+</html>
